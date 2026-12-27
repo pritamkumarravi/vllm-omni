@@ -1,0 +1,18 @@
+{
+  "backend": "omni",
+  "device": "NVIDIA H200 NVL",
+  "torch": "2.14.0+cu132",
+  "cuda": "13.2",
+  "width": 1024,
+  "height": 1024,
+  "steps": 12,
+  "seed": 42,
+  "load_seconds": 15.04252323100809,
+  "warm_median_seconds": 3.1755370429891627,
+  "warm_seconds": [
+    3.167447084997548,
+    3.1755370429891627,
+    3.183984620991396
+  ],
+  "peak_reserved_gib": 37.474609375
+}

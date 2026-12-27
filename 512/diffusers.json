@@ -1,0 +1,18 @@
+{
+  "backend": "diffusers",
+  "device": "NVIDIA H200 NVL",
+  "torch": "2.14.0+cu132",
+  "cuda": "13.2",
+  "width": 512,
+  "height": 512,
+  "steps": 12,
+  "seed": 42,
+  "load_seconds": 7.843428660999052,
+  "warm_median_seconds": 0.7407022349943873,
+  "warm_seconds": [
+    0.7422277230070904,
+    0.7407022349943873,
+    0.7397846459934954
+  ],
+  "peak_reserved_gib": 34.21875
+}
